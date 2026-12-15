@@ -1,0 +1,17 @@
+# HH:MM|canal|prioridade|remetente|assunto (dados fictícios de exemplo)
+06:30|email|normal|boletim|Resumo da madrugada
+07:05|email|normal|chefe|Relatório pronto para revisão
+07:10|email|normal|chefe|Anexo do relatório
+07:12|chat|alta|mae|Foto do almoço de domingo
+07:15|chat|normal|grupo|Alguém viu o jogo?
+07:20|chat|normal|grupo|Meme do jogo
+07:25|app|baixa|loja|Promoção relâmpago
+07:30|app|baixa|loja|Cupom de frete grátis
+07:35|sms|urgente|banco|Codigo de confirmacao 483920
+07:40|sms|urgente|banco|Codigo de confirmacao 483920
+08:00|email|normal|cliente|Proposta aprovada
+08:05|email|normal|cliente2|Contrato assinado
+08:10|email|normal|fornecedor|Nota fiscal emitida
+08:15|email|normal|newsletter|Novidades da semana
+23:10|chat|normal|amigo|Bora jogar?
+23:15|sms|urgente|mae|Liga quando puder, é importante
