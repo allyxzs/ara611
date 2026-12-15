@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes (100% offline)
+        run: cargo test
+      - name: Demo determinística e gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara611
+          ./bin/ara611 demo
+          ./bin/ara611 avaliar exemplo/eventos.txt
+          ./bin/ara611 grafico /tmp/grafico-611.svg
+          diff assets/grafico.svg /tmp/grafico-611.svg
