@@ -1,0 +1,18 @@
+[package]
+name = "ara611"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 611 Notificações Inteligentes — alertas certos sem spam, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara611"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara611"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
